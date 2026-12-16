@@ -251,8 +251,8 @@ builds from their own discs.
 ### Before you publish anything
 
 1. Build the release from a clean checkout with the release scripts in `tools/release/`.
-2. Run the taint scan on the finished package: `tools/release/scan_release.sh` (Linux),
-   `tools/release/scan_release_macos.sh` (macOS) or `tools\release\scan_release.cmd` (Windows).
+2. Run the taint scan on the finished package: [Linux scan](tools/release/scan_release.sh), [macOS scan](tools/release/scan_release_macos.sh) or
+   [scan_release.cmd](tools/release/scan_release.cmd) (Windows).
    It checks the package byte for byte against the generated code, a compiled game library and
    the game's shaders, and it must pass. Explain any match it reports, as our release notes do.
 3. Unpack your own download and look at what is in it before you share the link.
